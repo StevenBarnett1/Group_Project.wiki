@@ -13,7 +13,7 @@ All users can view a sampling of the most recent questions.
 Logged in users can post comments on questions.
 Logged in users can edit and delete their own comments.
 All users can view comments or questions.
-5. FauxLikes
+5. Votes
 Logged in users can upvote/downvote questions and comments.
 Logged in users can remove their own upvotes/downvotes from questions and comments.
 All users can see how many users have upvoted/downvoted a question or comment.
