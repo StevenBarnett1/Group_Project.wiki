@@ -5,8 +5,8 @@
    * A logged in user may see their user profile, create a user, edit their information, or delete their account without causing a refreshing/redirect.
       * `GET /api/users/:id(\\d+)`
       * `POST /api/users`
-      * router.put(/users/:id(\\d+))
-      * router.delete(/users/:id(\\d+))
+      * `PUT /api/users/:id(\\d+)`
+      * `DELETE /api/users/:id(\\d+))`
 
 ## Questions
    * A logged in user may see all of the questions posted, add questions, navigate to a specific question, edit a specific question, and delete a specific question without causing a refreshing/redirect.
