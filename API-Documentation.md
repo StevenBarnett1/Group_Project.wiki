@@ -17,11 +17,12 @@
       * router.delete(/questions/:id(\\d+))
 
 ## Answers
-1. router.get(/questions/:questionId(\\d+)/answers) ------
-2. router.get(/answers/:answerId(\\d+)) ------
-3. router.post(/questions/:questionId(\\d+)/answers)
-4. router.put(/answers/:answerId(\\d+))
-5. router.delete(/answers/:answerId(\\d+))
+   * A logged in user may see all the answers posted to an answer, navigate to a specific answer, add answers to a specific question, edit a specific answer, and delete a specific answer without causing a refreshing/redirect.
+      * router.get(/questions/:questionId(\\d+)/answers) ------
+      * router.get(/answers/:answerId(\\d+)) ------
+      * router.post(/questions/:questionId(\\d+)/answers)
+      * router.put(/answers/:answerId(\\d+))
+      * router.delete(/answers/:answerId(\\d+))
 
 ## Comments
 1. router.get(/answers/:answerId(\\d+)/comments)
