@@ -1,6 +1,7 @@
 ![](https://ibb.co/MGBb2rs)
 
 ## Users
+
 | Column name | data type | details                 |
 |-------------|-----------|-------------------------|
 | id          | integer   | not null, primary key   |
