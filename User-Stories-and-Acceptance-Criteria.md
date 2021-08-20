@@ -1,5 +1,5 @@
 ## Log In
-Given that I am a logged-out user and
+1. Given that I am a logged-out user and
   When I navigate to /users/login
   Then there will be a login form with an email and password field and a “Login” button to submit the form
 When I try to fill out the form with an invalid email and password combination and press Enter or press the “Login” button
