@@ -23,7 +23,7 @@ This page displays the ten most recent Questions and their Votes, as well as a n
 * `GET /`
 * `POST /questions/:questionId/votes`
 * `DELETE /questions/:questionId/votes/:voteId`
-* `PUT /questions/:questionId/votes/:voteId`--------------------------------------------
+* `PUT /questions/:questionId/votes/:voteId`
 ## `/questions`
 
 This page displays a form with which a logged in user can craft a new Question, as well as a navigation bar with login/signup or logout buttons.
