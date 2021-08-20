@@ -57,26 +57,26 @@
    * Then my question will be created and I will be redirected to /
  
 ## Deleting Questions
-Given that I am a logged-out user and 
-When I navigate to a specific question
-Then I will be unable to delete the question
-Given that I am a logged-in user and 
-When I navigate to one of my questions
-Then I will be able to delete the question, once deleted, I will be redirected to /
-Given that I am a logged-in user and 
-When I navigate to questions that are not my own
-Then I will not be able to delete the question
+1. Given that I am a logged-out user and 
+   * When I navigate to a specific question
+   * Then I will be unable to delete the question
+2. Given that I am a logged-in user and 
+   * When I navigate to one of my questions
+   * Then I will be able to delete the question, once deleted, I will be redirected to /
+3. Given that I am a logged-in user and 
+   * When I navigate to questions that are not my own
+   * Then I will not be able to delete the question
  
 ## Editing Questions
-Given that I am a logged-in user and
-When I am trying to edit a question with new words
-I will be able to change the question title
-Given that I am a logged-in user and
-When I am trying to edit a question with empty title
-I will be shown “invalid question” error
-Given that I am a logged-out user and
-When I am trying to edit a question
-I will be shown “sign in” button at upper right corner
+1. Given that I am a logged-in user and
+   * When I am trying to edit a question with new words
+   * I will be able to change the question title
+2. Given that I am a logged-in user and
+   * When I am trying to edit a question with empty title
+   * I will be shown “invalid question” error
+3. Given that I am a logged-out user and
+   * When I am trying to edit a question
+   * I will be shown “sign in” button at upper right corner
  
 ## Getting Comments
 Given that I am a logged-out user and 
