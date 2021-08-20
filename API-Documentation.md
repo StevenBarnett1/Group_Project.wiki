@@ -1,8 +1,8 @@
 ## Users: 
-router.get(/users/:id(\\d+))
-router.post(/users)
-router.put(/users/:id(\\d+))
-router.delete(/users/:id(\\d+))
+1. router.get(/users/:id(\\d+))
+2. router.post(/users)
+3. router.put(/users/:id(\\d+))
+4. router.delete(/users/:id(\\d+))
 
 ## Questions:
 router.get(/)
