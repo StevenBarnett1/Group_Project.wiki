@@ -10,7 +10,7 @@
 
 ## Questions
    * A logged in user may see all of the questions posted, add questions, navigate to a specific question, edit a specific question, and delete a specific question without causing a refreshing/redirect.
-      * router.get(/)
+      * `GET/api/`
       * router.get(/questions/:id(\\d+))
       * router.post(/)
       * router.put(/questions/:id(\\d+))
