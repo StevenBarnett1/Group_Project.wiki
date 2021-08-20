@@ -17,16 +17,16 @@
 
 	
 ## Registration
-Given that I have not created an account and
+1. Given that I have not created an account and
    * When I navigate to /users/register
-Then I will see a form with username, email, and password fields, followed by a “Create User” button
-When I enter an invalid email, username or password
-Then at the top of the form, I will see a red message “Account creation failed, invalid (username/email/password) :( please try again”.
-When I enter a valid username, password, and email
-Then a user account will be created, automatically logged in, and redirected to /
-Given that I am a logged in user
-When I navigate to /users/register
-Then I will be redirected to /
+   * Then I will see a form with username, email, and password fields, followed by a “Create User” button
+2. When I enter an invalid email, username or password
+   * Then at the top of the form, I will see a red message “Account creation failed, invalid (username/email/password) :( please try again”.
+3. When I enter a valid username, password, and email
+   * Then a user account will be created, automatically logged in, and redirected to /
+4. Given that I am a logged in user
+   * When I navigate to /users/register
+   * Then I will be redirected to /
 
 ## Getting Questions
 Given that I am a logged-out user and 
