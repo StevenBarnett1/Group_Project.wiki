@@ -24,7 +24,7 @@ This page displays the ten most recent Questions and their Votes, as well as a n
 * `POST /questions/:questionId/votes`
 * `DELETE /questions/:questionId/votes/:voteId`
 * `PUT /questions/:questionId/votes/:voteId`
-## `/questions`
+## `/create-question`
 
 This page displays a form with which a logged in user can craft a new Question, as well as a navigation bar with login/signup or logout buttons.
 
@@ -37,14 +37,15 @@ This page displays individual Questions with associated answers and Votes, as we
 * `DELETE /questions/:questionId/votes/:voteId`
 * `PUT /questions/:questionId/votes/:voteId`
 * `POST /questions/:questionId/answers`
-* `DELETE questions/:questionId/answers/:answerId`
 
 ## `/answers/:id`
-This page displays individual answers with associated comments, as well as a navigation bar with login/signup or logout buttons. If the logged in user owns the answer, this page also displays an update and delete button. Logged in users can post comments to this answer. The logged in owners of those comments can update or delete them.
+This page displays an individual answer with associated comments, as well as a navigation bar with login/signup or logout buttons. If the logged in user owns the answer, this page also displays an update and delete button. Logged in users can post comments to this answer. The logged in owners of those comments can update or delete them.
 
-* `GET /questions/:questionId/answers/:answerId`
-* `PUT /questions/:questionId/answers/:answerId`
-* `POST /answers/:id/comments`
-* `DELETE comments/:commentId`
-* `PUT /answers/:id/comments/:commentId`
+* `POST /answers/:id`
+* `PUT /answers/:id`
 
+## `/comments/:id`
+This page displays an individual comment, as well as a navigation bar with login/signup or logout buttons. If the logged in user owns the comment, this page also displays an update and delete button.
+
+* `DELETE /comments/:commentId`
+* `PUT /comments/:commentId`
