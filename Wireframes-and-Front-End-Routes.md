@@ -33,14 +33,17 @@ This page displays a form with which a logged in user can craft a new Question, 
 This page displays individual Questions with associated answers and Votes, as well as a navigation bar with login/signup or logout buttons. If the logged in user owns the question, this page also displays an update and delete button. Logged in users can vote on the questions and answers on this page, and can post answers. The logged in owners of those answers can update or delete them.
 
 * `GET /questions/:id`
-* `POST /questions/:id/votes/:voteId`
+* `POST /questions/:questionId/votes`
 * `DELETE /questions/:id/votes/:voteId`
 * `POST /questions/:id/answers`
-* `DELETE /questions/:id/answers/:answerId`
+* `DELETE answers/:answerId`
 
 ## `/answers/:id`
 This page displays individual answers with associated comments, as well as a navigation bar with login/signup or logout buttons. If the logged in user owns the answer, this page also displays an update and delete button. Logged in users can post comments to this answer. The logged in owners of those comments can update or delete them.
 
 * `GET /answers/:id`
+* `PUT /answers/:id`
 * `POST /answers/:id/comments`
-* `DELETE /answers/:id/comments/:commentId`
+* `DELETE comments/:commentId`
+* `PUT /answers/:id/comments/:commentId`
+
