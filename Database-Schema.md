@@ -1,6 +1,6 @@
 ![](https://ibb.co/MGBb2rs)
 
-## Users
+## `Users`
 
 | Column name | data type | details                 |
 |-------------|-----------|-------------------------|
@@ -10,45 +10,45 @@
 | email       | string    | not null, index, unique |
 | created_at  | datetime  | not null                |
 | updated_at  | datetime  | not null                |
-* index on email, unique: true
+* index on `email, unique: true`
 
-## Questions
+## `Questions`
 | Column name | data type | details               |
 |-------------|-----------|-----------------------|
 | id          | integer   | not null, primary key |
 | body        | text      | not null              |
 | userId      | integer   | not null, foreign key |
-* userId references users table
+* `userId` references `users` table
 
-## Votes
+## `Votes`
 | Column name | data type | details               |
 |-------------|-----------|-----------------------|
 | id          | integer   | not null, primary key |
 | userId      | integer   | not null, foreign key |
 | voteType    | boolean   | boolean               |
 | questionId  | integer   | not null, foreign key |
-* questionId references questions table
-* userId references users table
+* `questionId` references `questions` table
+* `userId` references `users` table
 
-## answers
+## `answers`
 | Column name | data type | details               |
 |-------------|-----------|-----------------------|
 | id          | integer   | not null, primary key |
 | body        | text      | not null              |
 | questionId  | integer   | not null, foreign key |
 | userId      | integer   | not null, foreign key |
-* questionId references questions table
-* userId references questions table
+* `questionId` references `questions` table
+* `userId` references `questions` table
 
-## comments
+## `comments`
 | Column name | data type | details               |
 |-------------|-----------|-----------------------|
 | id          | integer   | not null, primary key |
 | body        | text      | not null              |
 | answerId    | integer   | not null, foreign key |
 | userId      | integer   | not null, foreign key |
-* answerId references answers table
-* userId references users table
+* `answerId` references `answers` table
+* `userId` references `users` table
 
 
 
