@@ -18,7 +18,7 @@
 	
 ## Registration
 Given that I have not created an account and
-When I navigate to /users/register
+   * When I navigate to /users/register
 Then I will see a form with username, email, and password fields, followed by a “Create User” button
 When I enter an invalid email, username or password
 Then at the top of the form, I will see a red message “Account creation failed, invalid (username/email/password) :( please try again”.
