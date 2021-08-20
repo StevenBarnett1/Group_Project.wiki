@@ -79,27 +79,27 @@
    * I will be shown “sign in” button at upper right corner
  
 ## Getting Comments
-Given that I am a logged-out user and 
-When I click on the comments dropdown for an answer
-I will be able to see all of the comments for that answer
-Given that I am a logged-in user and 
-When I click on the comments dropdown for an answer
-I will be able to see all of the comments for that answer
+1. Given that I am a logged-out user and 
+   * When I click on the comments dropdown for an answer
+   * I will be able to see all of the comments for that answer
+2. Given that I am a logged-in user and 
+   * When I click on the comments dropdown for an answer
+   * I will be able to see all of the comments for that answer
 
 ## Posting Comments
-Given that I am logged-in
-I am on the specific question and answer / route
-I will be able to write a comments for the answer on the specific question
-Given that I am not logged-in or created an account
-I am on the question/ route
-I won’t be able to click on the comments since I am not logged-in or haven’t created an account
-The website will display a message stating that “Please log-in or create an account to write a comment.”
-Given that I logged-in and try to post a comment without writing anything
-I am on the questions / route
-When I try to post a comment without writing anything and click post, an error will display “Your comments are empty please write something in order to post it. :(“
-Given I post a comment and exceed the length of characters
-I am on the questions / route and writing a comment
-When it exceeds the amount of characters is given and when I click post, it will display an error  message saying that the amount of characters I used are exceeding the limits.
+1. Given that I am logged-in
+   * I am on the specific question and answer / route
+   * I will be able to write a comments for the answer on the specific question
+2. Given that I am not logged-in or created an account
+   * I am on the question/ route
+   * I won’t be able to click on the comments since I am not logged-in or haven’t created an account
+   * The website will display a message stating that “Please log-in or create an account to write a comment.”
+3. Given that I logged-in and try to post a comment without writing anything
+   * I am on the questions / route
+   * When I try to post a comment without writing anything and click post, an error will display “Your comments are empty please write something in order to post it. :(“
+4. Given I post a comment and exceed the length of characters
+   * I am on the questions / route and writing a comment
+   * When it exceeds the amount of characters is given and when I click post, it will display an error  message saying that the amount of characters I used are exceeding the limits.
  
 ## Deleting Comments
 Given that I am a logged-out user and 
