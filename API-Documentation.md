@@ -19,10 +19,10 @@
 ## Answers
    * A logged in user may see all the answers posted to an answer, navigate to a specific answer, add answers to a specific question, edit a specific answer, and delete a specific answer without causing a refreshing/redirect.
       * `GET /api/questions/:questionId(\\d+)/answers`
-      * router.get(/answers/:answerId(\\d+)) ------
-      * router.post(/questions/:questionId(\\d+)/answers)
-      * router.put(/answers/:answerId(\\d+))
-      * router.delete(/answers/:answerId(\\d+))
+      * `GET /api/answers/:answerId(\\d+)`
+      * `POST /api/questions/:questionId(\\d+)/answers`
+      * `PUT /api/answers/:answerId(\\d+)`
+      * `DELETE /api/answers/:answerId(\\d+)`
 
 ## Comments
    * A logged in user may see all the comments posted to an answer, navigate to a specific comment, add comments to a specific answer, edit a specific comment, and delete a specific comment without causing a refreshing/redirect.
