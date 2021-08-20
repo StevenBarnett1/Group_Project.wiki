@@ -1,7 +1,7 @@
 ## Welcome to the express-project-planning-example wiki!
 
 This example will be based off Quora.
-Doguora, a Quora clone, is a question and answer website where people go to find information about dogs.
+   Doguora, a Quora clone, is a question and answer website where people go to find information about dogs.
 
 [[API Documentation | API Documentation]]
 
