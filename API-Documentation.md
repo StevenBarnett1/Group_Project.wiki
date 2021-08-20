@@ -4,7 +4,7 @@
 ## Users
    * A logged in user may see their user profile, create a user, edit their information, or delete their account without causing a refreshing/redirect.
       * GET (/users/:id(\\d+))
-      * router.post(/users)
+      * `POST (/users)`
       * router.put(/users/:id(\\d+))
       * router.delete(/users/:id(\\d+))
 
