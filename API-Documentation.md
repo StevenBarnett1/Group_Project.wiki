@@ -5,27 +5,27 @@
 4. router.delete(/users/:id(\\d+))
 
 ## Questions:
-router.get(/)
-router.get(/questions/:id(\\d+))
-router.post(/)
-router.put(/questions/:id(\\d+))
-router.delete(/questions/:id(\\d+))
+1. router.get(/)
+2.router.get(/questions/:id(\\d+))
+3. router.post(/)
+4. router.put(/questions/:id(\\d+))
+5. router.delete(/questions/:id(\\d+))
 
 ## Answers:
-router.get(/questions/:questionId(\\d+)/answers) ------
-router.get(/answers/:answerId(\\d+)) ------
-router.post(/questions/:questionId(\\d+)/answers)
-router.put(/answers/:answerId(\\d+))
-router.delete(/answers/:answerId(\\d+))
+1. router.get(/questions/:questionId(\\d+)/answers) ------
+2. router.get(/answers/:answerId(\\d+)) ------
+3. router.post(/questions/:questionId(\\d+)/answers)
+4. router.put(/answers/:answerId(\\d+))
+5. router.delete(/answers/:answerId(\\d+))
 
 ## Comments
-router.get(/answers/:answerId(\\d+)/comments)
-router.get(/comments/:commentId(\\d+))
-router.post(/answers/:answerId(\\d+)/comments)
-router.put(/comments/:commentId(\\d+))
-router.delete(/comments/:commentId(\\d+))
+1. router.get(/answers/:answerId(\\d+)/comments)
+2. router.get(/comments/:commentId(\\d+))
+3. router.post(/answers/:answerId(\\d+)/comments)
+4. router.put(/comments/:commentId(\\d+))
+5. router.delete(/comments/:commentId(\\d+))
 
 ## Votes
-router.post(/questions/:questionId(\\d+)/votes)
-router.put(/questions/:questionId(\\d+)/votes/:voteId(\\d+))
-router.delete(/questions/:questionId(\\d+)/votes/:voteId(\\d+))
+1. router.post(/questions/:questionId(\\d+)/votes)
+2. router.put(/questions/:questionId(\\d+)/votes/:voteId(\\d+))
+3. router.delete(/questions/:questionId(\\d+)/votes/:voteId(\\d+))
