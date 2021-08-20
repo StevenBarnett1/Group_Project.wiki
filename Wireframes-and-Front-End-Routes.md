@@ -68,7 +68,11 @@ get(/answers/:answerId(\\d+)) ------
 Comments
 
 get(/answers/:answerId(\\d+)/comments)
+post(/answers/:answerId(\\d+)/comments)
+delete(/answers/:answerId(\\d+/comments)
 get(/comments/:commentId(\\d+))
+post(/comments/:commentId(\\d+))
+delete(/comments/:commentId/(\\d+))
 
 Votes
 
