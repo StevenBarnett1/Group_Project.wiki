@@ -18,14 +18,14 @@ router.post(/questions/:questionId(\\d+)/answers)
 router.put(/answers/:answerId(\\d+))
 router.delete(/answers/:answerId(\\d+))
 
-Comments
+## Comments
 router.get(/answers/:answerId(\\d+)/comments)
 router.get(/comments/:commentId(\\d+))
 router.post(/answers/:answerId(\\d+)/comments)
 router.put(/comments/:commentId(\\d+))
 router.delete(/comments/:commentId(\\d+))
 
-Votes
+## Votes
 router.post(/questions/:questionId(\\d+)/votes)
 router.put(/questions/:questionId(\\d+)/votes/:voteId(\\d+))
 router.delete(/questions/:questionId(\\d+)/votes/:voteId(\\d+))
