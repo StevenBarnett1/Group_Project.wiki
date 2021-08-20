@@ -113,12 +113,12 @@
    * Then I will not be able to delete the comment
 
 ## Editing Comments
-Given that I am logged-in
-When I am in the comment / route and click edit on my own comment
-I will be able to edit my own comment and will appear once I finish editing the comment.
-Given that I am logged-out 
-When I am in the comment / route 
-I won’t be able to edit my own comment.
+1. Given that I am logged-in
+   * When I am in the comment / route and click edit on my own comment
+   * I will be able to edit my own comment and will appear once I finish editing the comment.
+2. Given that I am logged-out 
+   * When I am in the comment / route 
+   * I won’t be able to edit my own comment.
  
 ## Getting Answers
 Given that I am a logged-out user and 
