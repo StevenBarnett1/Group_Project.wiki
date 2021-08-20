@@ -102,15 +102,15 @@
    * When it exceeds the amount of characters is given and when I click post, it will display an error  message saying that the amount of characters I used are exceeding the limits.
  
 ## Deleting Comments
-Given that I am a logged-out user and 
-When I navigate to a specific answer’s comment
-Then I will be unable to delete the comment
-Given that I am a logged-in user and 
-When I navigate to a specific answer’s comment that is my own
-Then I will be able to delete the comment, the comment will be deleted and I will not be redirected, I will still see the list of other comments
-Given that I am a logged-in user and 
-When I navigate to a specific answer’s comment that is not my own
-Then I will not be able to delete the comment
+1. Given that I am a logged-out user and 
+   * When I navigate to a specific answer’s comment
+   * Then I will be unable to delete the comment
+2. Given that I am a logged-in user and 
+   * When I navigate to a specific answer’s comment that is my own
+   * Then I will be able to delete the comment, the comment will be deleted and I will not be redirected, I will still see the list of other comments
+3. Given that I am a logged-in user and 
+   * When I navigate to a specific answer’s comment that is not my own
+   * Then I will not be able to delete the comment
 
 ## Editing Comments
 Given that I am logged-in
