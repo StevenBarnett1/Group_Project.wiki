@@ -33,6 +33,7 @@
       * router.delete(/comments/:commentId(\\d+))
 
 ## Votes
-1. router.post(/questions/:questionId(\\d+)/votes)
-2. router.put(/questions/:questionId(\\d+)/votes/:voteId(\\d+))
-3. router.delete(/questions/:questionId(\\d+)/votes/:voteId(\\d+))
+   * A logged in user may add an upvote to a specific question, change the upvote to a downvote, and delete the upvote without causing a refreshing/redirect.
+      * router.post(/questions/:questionId(\\d+)/votes)
+      * router.put(/questions/:questionId(\\d+)/votes/:voteId(\\d+))
+      * router.delete(/questions/:questionId(\\d+)/votes/:voteId(\\d+))
