@@ -151,10 +151,10 @@ I will be able to delete my own answers
 After deleting an answer it will no longer appear under its parent question
  
 ## Editing Answers
-Given that I am logged-in
-When I  click on the answer and direct to the answer / route
-I will see all the answers I answered and I will be able to choose the one I want to edit and edit it
+1. Given that I am logged-in
+> When I  click on the answer and direct to the answer / route
+2. I will see all the answers I answered and I will be able to choose the one I want to edit and edit it
 Once I finished editing the answer, the new answer will appear on the question
-Given that I am logged-out 
+3. Given that I am logged-out 
 When I navigate and click on the answer button
 The website will display a message says “You just log-in to your account in order to see or edit your answer”
