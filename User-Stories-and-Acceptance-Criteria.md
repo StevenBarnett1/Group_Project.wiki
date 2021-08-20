@@ -121,26 +121,26 @@
    * I won’t be able to edit my own comment.
  
 ## Getting Answers
-Given that I am a logged-out user and 
-When I click on the answers dropdown for a question
-I will be able to see all of the answers for that question
-Given that I am a logged-in user and 
-When I click on the answers dropdown for an question
-I will be able to see all of the answers for that question
+1. Given that I am a logged-out user and 
+   * When I click on the answers dropdown for a question
+   * I will be able to see all of the answers for that question
+2. Given that I am a logged-in user and 
+   * When I click on the answers dropdown for an question
+   * I will be able to see all of the answers for that question
 
 ## Posting Answers
-Given that I’m not logged-in
-I will not be able to post answers to any questions 
-Given that I am logged in
-I can post an answer to a question
-When the answer is posted, it will appear under the question
-Given that when I try to post a answers without a answers
-When I’m on the post answers / route and post a answers without an answers
-The website will display an error message “Invalid post, the answer is empty, please enter your answer. :(
-Error message will display “Invalid post, missing title and questions :(.
-Given that I haven’t created an account and try to post an answer
-When I click on a specific questions 
-The website will display a message asking me to create an account in order to post an answer.
+1. Given that I’m not logged-in
+   * I will not be able to post answers to any questions 
+2. Given that I am logged in
+   * I can post an answer to a question
+   * When the answer is posted, it will appear under the question
+3. Given that when I try to post a answers without a answers
+   * When I’m on the post answers / route and post a answers without an answers
+   * The website will display an error message “Invalid post, the answer is empty, please enter your answer. :(
+   * Error message will display “Invalid post, missing title and questions :(.
+4. Given that I haven’t created an account and try to post an answer
+   * When I click on a specific questions 
+   * The website will display a message asking me to create an account in order to post an answer.
  
 ## Deleting Answers
 1. Given that I’m not logged-in
