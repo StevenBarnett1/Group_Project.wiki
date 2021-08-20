@@ -4,9 +4,9 @@
 ## Users
    * A logged in user may see their user profile, create a user, edit their information, or delete their account.
       * router.get(/users/:id(\\d+))
-2. router.post(/users)
-3. router.put(/users/:id(\\d+))
-4. router.delete(/users/:id(\\d+))
+      * router.post(/users)
+      * router.put(/users/:id(\\d+))
+      * router.delete(/users/:id(\\d+))
 
 ## Questions
 1. router.get(/)
