@@ -26,11 +26,11 @@
 
 ## Comments
    * A logged in user may see all the comments posted to an answer, navigate to a specific comment, add comments to a specific answer, edit a specific comment, and delete a specific comment without causing a refreshing/redirect.
-      * router.get(/answers/:answerId(\\d+)/comments)
-      * router.get(/comments/:commentId(\\d+))
-      * router.post(/answers/:answerId(\\d+)/comments)
-      * router.put(/comments/:commentId(\\d+))
-      * router.delete(/comments/:commentId(\\d+))
+      * `GET /api/answers/:answerId(\\d+)/comments`
+      * `GET /api/comments/:commentId(\\d+)`
+      * `POST /api/answers/:answerId(\\d+)/comments`
+      * `PUT /api/comments/:commentId(\\d+)`
+      * `DELETE /api/comments/:commentId(\\d+)`
 
 ## Votes
    * A logged in user may add an upvote to a specific question, change the upvote to a downvote, and delete the upvote without causing a refreshing/redirect.
