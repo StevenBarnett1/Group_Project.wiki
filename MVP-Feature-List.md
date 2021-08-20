@@ -24,10 +24,8 @@
 * Link to live site - 
 * Link to Wiki docs - https://github.com/StevenBarnett1/Group_Project/wiki/_new
 ## Discussion of two features that show off the team's technical abilities-
-* Answers/comments on answers: Answer has many comments, comments belongs to answer
-* Search Questions: On each keystroke, it will search the database for a question/comment that has the letters you have typed so far
-* Discussion of both challenges faced and the way the team solved them-
-* Code snippets to highlight the best code-
 ## Bonus Features
 * Upvotes, order questions by popularity: Questions with most likes will be at top of home page
 * Replies to comments: Comments table will need a many to many relationship
+* Answers/comments on answers: Answer has many comments, comments belongs to answer
+* Search Questions: On each keystroke, it will search the database for a question/comment that has the letters you have typed so far
