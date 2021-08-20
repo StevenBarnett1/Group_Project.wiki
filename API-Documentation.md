@@ -6,7 +6,7 @@
 
 ## Questions:
 1. router.get(/)
-2.router.get(/questions/:id(\\d+))
+2. router.get(/questions/:id(\\d+))
 3. router.post(/)
 4. router.put(/questions/:id(\\d+))
 5. router.delete(/questions/:id(\\d+))
