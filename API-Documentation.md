@@ -2,13 +2,14 @@
    This web app uses the following API routes to dynamically update the page to create a single-page-app-like feel for the user for specific features.
 
 ## Users
-   * A logged in user may see their user profile, create a user, edit their information, or delete their account.
+   * A logged in user may see their user profile, create a user, edit their information, or delete their account without causing a refreshing/redirect.
       * router.get(/users/:id(\\d+))
       * router.post(/users)
       * router.put(/users/:id(\\d+))
       * router.delete(/users/:id(\\d+))
 
 ## Questions
+   * A logged in user may see all of the questions posted, add questions, navigate to a specific question, edit a specific question, and delete a specific question without causing a refreshing/redirect.
 1. router.get(/)
 2. router.get(/questions/:id(\\d+))
 3. router.post(/)
