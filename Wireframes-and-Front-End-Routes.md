@@ -21,9 +21,9 @@ Sign up page
 This page displays the ten most recent Questions and their Votes, as well as a navigation bar with login/signup or logout buttons. Each Question has an update and delete button if it belongs to the currently logged in user. Logged in users can Vote on the Questions on this page.
 
 * `GET /`
-* `POST /questions/:questionId(\d+)/votes`
-* `DELETE /questions/:questionId(\d+)/votes/:voteId(\\d+)`
-## `/Questions`
+* `POST /questions/:questionId/votes`
+* `DELETE /questions/:questionId/votes/:voteId`
+## `/questions`
 
 This page displays a form with which a logged in user can craft a new Question, as well as a navigation bar with login/signup or logout buttons.
 
@@ -68,11 +68,7 @@ get(/answers/:answerId(\\d+)) ------
 Comments
 
 get(/answers/:answerId(\\d+)/comments)
-post(/answers/:answerId(\\d+)/comments)
-delete(/answers/:answerId(\\d+/comments)
 get(/comments/:commentId(\\d+))
-post(/comments/:commentId(\\d+))
-delete(/comments/:commentId/(\\d+))
 
 Votes
 
