@@ -1,4 +1,4 @@
-## Welcome to the express-project-planning-example wiki!
+## Welcome to the express-project-planning-Doguora wiki!
 
 This example will be based off Quora.
 
