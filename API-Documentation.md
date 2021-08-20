@@ -25,11 +25,12 @@
       * router.delete(/answers/:answerId(\\d+))
 
 ## Comments
-1. router.get(/answers/:answerId(\\d+)/comments)
-2. router.get(/comments/:commentId(\\d+))
-3. router.post(/answers/:answerId(\\d+)/comments)
-4. router.put(/comments/:commentId(\\d+))
-5. router.delete(/comments/:commentId(\\d+))
+   * A logged in user may see all the comments posted to an answer, navigate to a specific comment, add comments to a specific answer, edit a specific comment, and delete a specific comment without causing a refreshing/redirect.
+      * router.get(/answers/:answerId(\\d+)/comments)
+      * router.get(/comments/:commentId(\\d+))
+      * router.post(/answers/:answerId(\\d+)/comments)
+      * router.put(/comments/:commentId(\\d+))
+      * router.delete(/comments/:commentId(\\d+))
 
 ## Votes
 1. router.post(/questions/:questionId(\\d+)/votes)
