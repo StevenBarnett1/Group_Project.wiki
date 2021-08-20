@@ -143,18 +143,18 @@ When I click on a specific questions
 The website will display a message asking me to create an account in order to post an answer.
  
 ## Deleting Answers
-Given that I’m not logged-in
-I will not be able to delete other’s answers
-Given that I am logged-in
-I will not be able to delete other’s answers
-I will be able to delete my own answers
-After deleting an answer it will no longer appear under its parent question
+1. Given that I’m not logged-in
+   * I will not be able to delete other’s answers
+2. Given that I am logged-in
+   * I will not be able to delete other’s answers
+3. I will be able to delete my own answers
+   * After deleting an answer it will no longer appear under its parent question
  
 ## Editing Answers
 1. Given that I am logged-in
    * When I  click on the answer and direct to the answer / route
 2. I will see all the answers I answered and I will be able to choose the one I want to edit and edit it
-Once I finished editing the answer, the new answer will appear on the question
+   * Once I finished editing the answer, the new answer will appear on the question
 3. Given that I am logged-out 
-When I navigate and click on the answer button
-The website will display a message says “You just log-in to your account in order to see or edit your answer”
+   * When I navigate and click on the answer button
+   * The website will display a message says “You just log-in to your account in order to see or edit your answer”
