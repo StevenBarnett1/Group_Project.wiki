@@ -29,18 +29,18 @@
    * Then I will be redirected to /
 
 ## Getting Questions
-Given that I am a logged-out user and 
-When I navigate to /
-Then I will be able to see all of the questions
-Given that I am a logged-in user and 
-When I navigate to /
-Then I will be able to see all of the questions
-Given that I am a logged-out user and
-When I navigate to  /questions/:id 
-Then I will be able to see the specific question
-Given that I am a logged-in user and
-When I navigate to /questions/:id
-Then I will be able to see the specific question
+1. Given that I am a logged-out user and 
+   * When I navigate to /
+   * Then I will be able to see all of the questions
+2. Given that I am a logged-in user and 
+   * When I navigate to /
+   * Then I will be able to see all of the questions
+3. Given that I am a logged-out user and
+   * When I navigate to  /questions/:id 
+   * Then I will be able to see the specific question
+4. Given that I am a logged-in user and
+   * When I navigate to /questions/:id
+   * Then I will be able to see the specific question
 
 ## Posting Questions 
 Given that I am a logged-out user and 
