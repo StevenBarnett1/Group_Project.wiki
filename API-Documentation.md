@@ -1,17 +1,17 @@
-## Users: 
+## Users
 1. router.get(/users/:id(\\d+))
 2. router.post(/users)
 3. router.put(/users/:id(\\d+))
 4. router.delete(/users/:id(\\d+))
 
-## Questions:
+## Questions
 1. router.get(/)
 2. router.get(/questions/:id(\\d+))
 3. router.post(/)
 4. router.put(/questions/:id(\\d+))
 5. router.delete(/questions/:id(\\d+))
 
-## Answers:
+## Answers
 1. router.get(/questions/:questionId(\\d+)/answers) ------
 2. router.get(/answers/:answerId(\\d+)) ------
 3. router.post(/questions/:questionId(\\d+)/answers)
