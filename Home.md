@@ -6,6 +6,6 @@ Home Page
 
 [[MVP Feature List | MVP Feature List]]
 
-[[Wireframes and Front End Routes | Wireframes and Front End Routes]]
-
 [[User Stories and Acceptance Criteria | User Stories and Acceptance Criteria]]
+
+[[Wireframes and Front End Routes | Wireframes and Front End Routes]]
