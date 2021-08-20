@@ -18,7 +18,7 @@
 
 ## Answers
    * A logged in user may see all the answers posted to an answer, navigate to a specific answer, add answers to a specific question, edit a specific answer, and delete a specific answer without causing a refreshing/redirect.
-      * router.get(/questions/:questionId(\\d+)/answers) ------
+      * `GET /api/questions/:questionId(\\d+)/answers`
       * router.get(/answers/:answerId(\\d+)) ------
       * router.post(/questions/:questionId(\\d+)/answers)
       * router.put(/answers/:answerId(\\d+))
