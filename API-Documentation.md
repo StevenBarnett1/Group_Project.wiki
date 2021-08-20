@@ -2,8 +2,8 @@
    This web app uses the following API routes to dynamically update the page to create a single-page-app-like feel for the user for specific features.
 
 ## Users
-   * A user
-1. router.get(/users/:id(\\d+))
+   * A logged in user may see their user profile, create a user, edit their information, or delete their account.
+   * router.get(/users/:id(\\d+))
 2. router.post(/users)
 3. router.put(/users/:id(\\d+))
 4. router.delete(/users/:id(\\d+))
