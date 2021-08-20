@@ -34,6 +34,6 @@
 
 ## Votes
    * A logged in user may add an upvote to a specific question, change the upvote to a downvote, and delete the upvote without causing a refreshing/redirect.
-      * `POST /api/questions/:questionId(\\d+)/votes`
-      * `PUT /api/questions/:questionId(\\d+)/votes/:voteId`
-      * `DELETE /api/questions/:questionId(\\d+)/votes/:voteId`
+      * `POST /api/questions/:questionId/votes`
+      * `PUT /api/questions/:questionId/votes/:voteId`
+      * `DELETE /api/questions/:questionId/votes/:voteId`
