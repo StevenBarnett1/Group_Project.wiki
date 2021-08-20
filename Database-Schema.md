@@ -25,7 +25,7 @@
 |-------------|-----------|-----------------------|
 | id          | integer   | not null, primary key |
 | userId      | integer   | not null, foreign key |
-| voteType    | boolean   |                       |
+| voteType    | boolean   | not null              |
 | questionId  | integer   | not null, foreign key |
 * `questionId` references `questions` table
 * `userId` references `users` table
