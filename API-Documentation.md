@@ -6,15 +6,15 @@
       * `GET /api/users/:id(\\d+)`
       * `POST /api/users`
       * `PUT /api/users/:id(\\d+)`
-      * `DELETE /api/users/:id(\\d+))`
+      * `DELETE /api/users/:id(\\d+)`
 
 ## Questions
    * A logged in user may see all of the questions posted, add questions, navigate to a specific question, edit a specific question, and delete a specific question without causing a refreshing/redirect.
-      * `GET/api/`
-      * router.get(/questions/:id(\\d+))
-      * router.post(/)
-      * router.put(/questions/:id(\\d+))
-      * router.delete(/questions/:id(\\d+))
+      * `GET /api/`
+      * `GET /api/questions/:id(\\d+)`
+      * `POST /api/`
+      * `PUT /api/questions/:id(\\d+)`
+      * `DELETE /api/questions/:id(\\d+)`
 
 ## Answers
    * A logged in user may see all the answers posted to an answer, navigate to a specific answer, add answers to a specific question, edit a specific answer, and delete a specific answer without causing a refreshing/redirect.
