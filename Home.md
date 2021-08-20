@@ -1,5 +1,7 @@
 Home Page
 
+[[API Documentation | API Documentation]]
+
 [[MVP Feature List | MVP Feature List]]
 
 [[Database Schema and Backend Routes | Database Schema and Backend Routes]]
