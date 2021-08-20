@@ -152,7 +152,7 @@ After deleting an answer it will no longer appear under its parent question
  
 ## Editing Answers
 1. Given that I am logged-in
-> When I  click on the answer and direct to the answer / route
+   * When I  click on the answer and direct to the answer / route
 2. I will see all the answers I answered and I will be able to choose the one I want to edit and edit it
 Once I finished editing the answer, the new answer will appear on the question
 3. Given that I am logged-out 
