@@ -8,12 +8,13 @@
 * Then at the top of the form, I will see a red message “Invalid Login :( please try again”.
 4. When I try to fill out the form with a valid email and password and press enter or press the “Login” button
 * Then I will be redirected to /
-* Given that I am a logged-in user
-When I refresh the homepage at /
-Then I will still be logged in
-Given that I am a logged-out user
-When I try to navigate to  /
-Then I will be redirected to /users/login
+5. Given that I am a logged-in user
+* When I refresh the homepage at /
+* Then I will still be logged in
+6. Given that I am a logged-out user
+* When I try to navigate to  /
+* Then I will be redirected to /users/login
+
 	
 ## Registration
 Given that I have not created an account and
