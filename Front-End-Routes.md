@@ -21,9 +21,9 @@ Sign up page
 This page displays the ten most recent Questions and their Votes, as well as a navigation bar with login/signup or logout buttons. Each Question has an update and delete button if it belongs to the currently logged in user. Logged in users can Vote on the Questions on this page.
 
 * `GET /`
-* `POST /questions/:questionId/votes`
-* `DELETE /questions/:questionId/votes/:voteId`
-* `PUT /questions/:questionId/votes/:voteId`
+* `POST /api/questions/:questionId/votes`
+* `DELETE /api/questions/:questionId/votes/:voteId`
+* `PUT /api/questions/:questionId/votes/:voteId`
 ## `/create-question`
 
 This page displays a form with which a logged in user can craft a new Question, as well as a navigation bar with login/signup or logout buttons.
@@ -34,18 +34,19 @@ This page displays individual Questions with associated answers and Votes, as we
 
 * `GET /questions/:questionId`
 * `POST /questions/:questionId/votes`
-* `DELETE /questions/:questionId/votes/:voteId`
-* `PUT /questions/:questionId/votes/:voteId`
-* `POST /questions/:questionId/answers`
+* `DELETE /api/questions/:questionId/votes/:voteId`
+* `PUT /api/questions/:questionId/votes/:voteId`
+* `POST /api/questions/:questionId/answers`
 
 ## `/answers/:id`
 This page displays an individual answer with associated comments, as well as a navigation bar with login/signup or logout buttons. If the logged in user owns the answer, this page also displays an update and delete button. Logged in users can post comments to this answer. The logged in owners of those comments can update or delete them.
 
-* `POST /answers/:id`
-* `PUT /answers/:id`
+* `POST /api/answers/:answerId/comments`
+* `PUT /api/answers/:id`
+* `DELETE /api/answers/:id`
 
 ## `/comments/:id`
 This page displays an individual comment, as well as a navigation bar with login/signup or logout buttons. If the logged in user owns the comment, this page also displays an update and delete button.
 
-* `DELETE /comments/:commentId`
-* `PUT /comments/:commentId`
+* `DELETE /api/comments/:commentId`
+* `PUT /api/comments/:commentId`
