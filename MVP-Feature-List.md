@@ -23,7 +23,6 @@
 * Technologies used - express/sequelize/github/pug/node/postbird/postgres
 * Link to live site - 
 * Link to Wiki docs - https://github.com/StevenBarnett1/Group_Project/wiki/_new
-## Discussion of two features that show off the team's technical abilities-
 ## Bonus Features
 * Upvotes, order questions by popularity: Questions with most likes will be at top of home page
 * Replies to comments: Comments table will need a many to many relationship
