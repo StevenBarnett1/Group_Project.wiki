@@ -43,18 +43,18 @@
    * Then I will be able to see the specific question
 
 ## Posting Questions 
-Given that I am a logged-out user and 
-When I navigate to / and try to create a question
-Then I will be redirected to /users/login and an error message will be displayed “Please sign-in to ask questions”
-Given that I am a logged-in user and 
-When I navigate to / and try to create a question
-Then I will be prompted to fill in a title and question body
-When I try to post a question with no title 
-Then an error message will be displayed “Invalid post, the title is still empty, please enter the title :(“
-When I try to post a question with no body 
-Then an error message will be displayed “Invalid post, the body is still empty, please enter the body :(“
-When I try to post a question with a title and body
-Then my question will be created and I will be redirected to /
+1. Given that I am a logged-out user and 
+   * When I navigate to / and try to create a question
+   * Then I will be redirected to /users/login and an error message will be displayed “Please sign-in to ask questions”
+2. Given that I am a logged-in user and 
+   * When I navigate to / and try to create a question
+   * Then I will be prompted to fill in a title and question body
+3. When I try to post a question with no title 
+   * Then an error message will be displayed “Invalid post, the title is still empty, please enter the title :(“
+4. When I try to post a question with no body 
+   * Then an error message will be displayed “Invalid post, the body is still empty, please enter the body :(“
+5. When I try to post a question with a title and body
+   * Then my question will be created and I will be redirected to /
  
 ## Deleting Questions
 Given that I am a logged-out user and 
